@@ -1,0 +1,47 @@
+{
+  "canonicalUrl": "",
+  "platform": "",
+  "sourceId": "",
+  "part": "",
+  "collection": "",
+  "title": "",
+  "creator": "",
+  "publishedAt": "",
+  "fetchedAt": "",
+  "duration": "",
+  "language": "",
+  "completeness": "",
+  "transcriptKind": "",
+  "anchorType": "",
+  "timecodeQuality": "transcript-aligned",
+  "toolchain": [
+    {
+      "tool": "",
+      "version": "",
+      "stage": ""
+    }
+  ],
+  "sha256": "",
+  "sha256Of": "transcript.md",
+  "rawSha256": {
+    "raw/<字幕或快照文件>": ""
+  },
+  "attempts": [
+    {
+      "stage": "P1",
+      "method": "",
+      "result": "success | failed | skipped",
+      "errorType": "",
+      "nextAction": ""
+    }
+  ],
+  "notes": "",
+  "corrections": [
+    {
+      "heard": "<字幕里写的>",
+      "correct": "<应为>",
+      "basis": "<依据：仓库名/原文/上下文/发音>",
+      "level": "已核实|推断|待核"
+    }
+  ]
+}
