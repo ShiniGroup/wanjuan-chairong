@@ -2,6 +2,8 @@
 
 免费开源的「拆书 + 轻量融书 + 阐述」skill。拆出来的书和知识卡与万卷策标准格式 100% 兼容。
 
+<h2 align="center">完整版套装地址：<a href="https://wanjuance.com">wanjuance.com</a></h2>
+
 ## 它做什么
 
 1. **拆书**：把书（epub / pdf / txt / 粘贴正文）或链接（B 站 / 小红书 / 公众号 / YouTube / 播客）拆成万卷标准格式的知识资产——`书页.md`、`知识点.md`、`原文.md`、封面，以及可选的场景压测。
